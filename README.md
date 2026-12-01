@@ -20,6 +20,8 @@ Unduh atau clone repository, lalu buka `index.html` di browser. Jika browser mem
 ├── index.html
 ├── README.md
 ├── .gitignore
+├── docs/
+│   └── penjelasan-berkas.md
 ├── css/
 │   └── style.css
 ├── js/
@@ -36,6 +38,8 @@ Unduh atau clone repository, lalu buka `index.html` di browser. Jika browser mem
         └── reference/
             └── agency-website-capture.png
 ```
+
+Penjelasan fungsi setiap berkas dan hubungan antarbagian tersedia di [`docs/penjelasan-berkas.md`](docs/penjelasan-berkas.md).
 
 ## Fitur
 
