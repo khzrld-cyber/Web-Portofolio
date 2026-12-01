@@ -1,54 +1,64 @@
-# Web Portofolio — Kaffy
+# Kaffy — Portofolio Digital
 
-Website portofolio digital untuk tugas PPLG. Situs ini menampilkan profil, keahlian, pengalaman belajar, tiga proyek, dan informasi kontak. Halaman dibuat dengan HTML, CSS, dan JavaScript tanpa framework atau proses build.
+Website portofolio untuk tugas PPLG yang menampilkan profil, kemampuan, proyek, perjalanan belajar, dan kontak.
 
-## Membuka website
+- **Website:** [kaffy-portfolio-eosin.vercel.app](https://kaffy-portfolio-eosin.vercel.app/)
+- **Repository:** [khzrld-cyber/Web-Portofolio](https://github.com/khzrld-cyber/Web-Portofolio)
 
-Cara tercepat: buka `index.html` di browser. Jika beberapa fitur browser membatasi file lokal, jalankan folder ini melalui ekstensi Live Server di Visual Studio Code, lalu buka alamat lokal yang ditampilkan.
+## Teknologi
 
-## Isi repository
+HTML, CSS, dan JavaScript murni. Website tidak memakai framework atau proses build.
+
+## Mulai
+
+Unduh atau clone repository, lalu buka `index.html` di browser. Jika browser membatasi fitur pada berkas lokal, buka folder ini menggunakan ekstensi Live Server di Visual Studio Code.
+
+## Struktur berkas
 
 ```text
-index.html                         Isi dan struktur halaman
-style.css                          Tata letak, warna, animasi, dan tampilan responsif
-script.js                          Bahasa, tema, pencarian, filter, progres, dan interaksi
-assets/kaffy-profile.jpg           Foto profil
-assets/kaffy-icon.svg              Ikon tab browser
-assets/website-agensi-screenshot.png Screenshot proyek Website Agensi Game
-assets/website-ini.png             Screenshot portofolio Kaffy
-assets/GDD Cocokkan Bentuk Final.html Game Bubu yang dapat dimainkan
-assets/Cuplikan layar ...png       Aset gambar pendukung
+.
+├── index.html
+├── README.md
+├── .gitignore
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── assets/
+    ├── games/
+    │   └── bubu-match-shapes.html
+    ├── icons/
+    │   └── kaffy-icon.svg
+    └── images/
+        ├── profile.jpg
+        ├── portfolio-screenshot.png
+        ├── website-agency.png
+        └── reference/
+            └── agency-website-capture.png
 ```
-
-Semua gambar dan ekspor game yang dipakai halaman disimpan di `assets/`. Jangan memindahkan atau mengganti nama berkas aset tanpa memperbarui alamat berkasnya di `index.html`.
 
 ## Fitur
 
-- Bahasa Indonesia dan English, tema terang dan gelap.
-- Pencarian serta filter proyek, penghitung karya, dan indikator progres halaman.
-- Animasi saat bagian halaman terlihat dan pratinjau screenshot di halaman yang sama.
-- Game Bubu tertanam di halaman. Tekan **Mulai game** untuk mulai; tekan **Berhenti** di bilah atas game untuk menghentikan sesi dan mengembalikan layar pembuka. Game tidak memutar suara sebelum dimulai.
-- Formulir kontak membuka Gmail dengan alamat penerima dan isi pesan yang telah disiapkan.
-- Bagian sertifikat menjelaskan bahwa sertifikat atau penghargaan belum tersedia.
+- Bahasa Indonesia dan English, serta tema terang dan gelap.
+- Navigasi responsif, pencarian dan filter karya, penghitung proyek, serta indikator progres halaman.
+- Animasi reveal dan pratinjau screenshot di dalam halaman.
+- Game Scratch Bubu yang tertanam, dengan kontrol mulai dan berhenti.
+- Formulir yang menyusun draf pesan Gmail untuk diperiksa dan dikirim oleh pengunjung.
+- Bagian sertifikat yang menyatakan dengan jujur bahwa belum ada sertifikat atau penghargaan.
 
-## Mengubah isi website
+## Mengubah isi
 
-1. Ubah teks, tautan, dan informasi proyek di `index.html`.
-2. Ubah warna, jarak, dan tata letak di `style.css`.
-3. Ubah perilaku fitur di `script.js`.
-4. Ganti foto atau screenshot dengan berkas di `assets/`, lalu sesuaikan nilai `src` gambar di `index.html`.
-5. Ganti ikon tab dengan memperbarui `assets/kaffy-icon.svg`.
-6. Untuk mengganti game Bubu, letakkan ekspor HTML game baru di `assets/` dan ubah alamat `src` pada `iframe` di `index.html`.
+- Isi halaman, tautan, dan gambar: `index.html`.
+- Warna, tata letak, responsivitas, dan animasi: `css/style.css`.
+- Perilaku tombol, bahasa, tema, pencarian, filter, progres, dan formulir: `js/script.js`.
+- Foto, screenshot, ikon, dan game: folder `assets/`.
 
-Alamat Gmail penerima formulir berada di `script.js`. Perbarui alamat itu jika penerima berubah. Formulir menyiapkan pesan di Gmail; pengunjung tetap meninjau dan mengirim pesan dari akun mereka sendiri.
+Pertahankan susunan folder dan perbarui alamat berkas di `index.html` jika memindahkan atau mengganti nama aset. Alamat Gmail penerima formulir dapat diperbarui di `js/script.js`.
 
-## Menerbitkan dengan GitHub Pages
+## Penerbitan
 
-1. Unggah semua berkas dan folder dalam repository ini ke cabang `main`; pertahankan `index.html` di folder utama.
-2. Di halaman repository GitHub, buka **Settings → Pages**.
-3. Pada **Build and deployment**, pilih **Deploy from a branch**, cabang `main`, dan folder `/(root)`, lalu simpan.
-4. Tunggu sampai GitHub Pages menampilkan alamat website pada bagian Pages.
+Website online saat ini diterbitkan di Vercel dari unggahan folder langsung. Deployment ini belum terhubung otomatis ke GitHub. Setelah mengubah berkas di repository, unggah ulang folder proyek terbaru ke Vercel agar website online ikut diperbarui.
 
-## Catatan proyek
+## Catatan
 
-Konten dan arah proyek disusun untuk portofolio sekolah. Implementasi kode website dibuat dengan bantuan AI dan telah ditinjau serta disesuaikan bersama pemilik portofolio. Game Bubu adalah ekspor proyek Scratch melalui TurboWarp Packager; informasi lisensi packager tercantum di dalam berkas ekspornya.
+Konten dan arah proyek disusun untuk portofolio sekolah. Implementasi kode dibuat dengan bantuan AI; kebutuhan, isi, aset, masukan, dan tinjauan hasil disiapkan bersama pemilik portofolio. Game Bubu merupakan ekspor HTML dari proyek Scratch melalui TurboWarp Packager; informasi lisensinya tercantum di dalam berkas game.
