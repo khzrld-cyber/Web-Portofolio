@@ -21,7 +21,8 @@ Unduh atau clone repository, lalu buka `index.html` di browser. Jika browser mem
 ├── README.md
 ├── .gitignore
 ├── docs/
-│   └── penjelasan-berkas.md
+│   ├── penjelasan-berkas.md
+│   └── rencana-website-portofolio.md
 ├── css/
 │   └── style.css
 ├── js/
@@ -40,6 +41,8 @@ Unduh atau clone repository, lalu buka `index.html` di browser. Jika browser mem
 ```
 
 Penjelasan fungsi setiap berkas dan hubungan antarbagian tersedia di [`docs/penjelasan-berkas.md`](docs/penjelasan-berkas.md).
+
+Dokumen perencanaan website yang terpisah dari Pitch Bible game Bubu ada di [`docs/rencana-website-portofolio.md`](docs/rencana-website-portofolio.md).
 
 ## Fitur
 
