@@ -295,7 +295,8 @@ h1,h2,h3,h4,p,figure { margin-top: 0; }
 .screenshot-repo { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 14px; padding: 13px 15px; border: 1px solid #d0d3c9; border-radius: 7px; background: #fffef8; }
 .screenshot-repo > div > span { color: #687069; font: 8px var(--mono); letter-spacing: .08em; }
 .screenshot-repo p { margin: 3px 0 0; color: #303832; font-size: 11px; }
-.screenshot-repo-pending { padding: 6px 9px; border: 1px solid #d3d5ca; border-radius: 20px; color: #6e766f; font: 7px var(--mono); white-space: nowrap; }
+.screenshot-repo-link { display: inline-flex; align-items: center; gap: 7px; padding: 8px 11px; border: 1px solid #ccd2c5; border-radius: 4px; background: #f1f3eb; color: #29342d; font: 9px var(--mono); text-decoration: none; white-space: nowrap; transition: background .2s, border-color .2s; }
+.screenshot-repo-link:hover { border-color: #97a48f; background: #e5eadf; }
 .screenshot-dialog-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; color: #687069; font: 8px var(--mono); letter-spacing: .06em; }
 .screenshot-return { display: inline-flex; align-items: center; gap: 12px; padding: 9px 12px; border: 0; border-radius: 4px; background: #202521; color: #f2f0e6; font: 600 10px var(--sans); cursor: pointer; }
 .screenshot-return span { color: var(--lime); font-size: 14px; }
@@ -307,7 +308,7 @@ h1,h2,h3,h4,p,figure { margin-top: 0; }
 .footer-wordmark { color: #f2f0e6; font-size: 18px; } .footer-inner>span,.back-top { color: #afb5b0; font-size: 9px; }
 .footer-inner>.copyright { color: #d1d7cd; font-size: 10px; }
 .back-top:hover { color: var(--lime); }
-.site-nav a:focus-visible,.language-toggle:focus-visible,.theme-toggle:focus-visible,.menu-toggle:focus-visible,.filter-chip:focus-visible,.project-search input:focus-visible,.project-detail summary:focus-visible,.button:focus-visible,.contact-button:focus-visible,.github-link:focus-visible,.contact-direct a:focus-visible,.screenshot-open:focus-visible,.screenshot-close:focus-visible,.screenshot-return:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+.site-nav a:focus-visible,.language-toggle:focus-visible,.theme-toggle:focus-visible,.menu-toggle:focus-visible,.filter-chip:focus-visible,.project-search input:focus-visible,.project-detail summary:focus-visible,.button:focus-visible,.contact-button:focus-visible,.github-link:focus-visible,.contact-direct a:focus-visible,.screenshot-open:focus-visible,.screenshot-close:focus-visible,.screenshot-return:focus-visible,.screenshot-repo-link:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
 @media(prefers-reduced-motion:reduce) { html{scroll-behavior:auto} *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important} }
 @media(prefers-reduced-motion:reduce) { .scroll-reveal { opacity: 1; clip-path: none; transform: none; filter: none; } }
 @media(max-width:1000px) {

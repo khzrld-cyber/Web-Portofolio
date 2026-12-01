@@ -158,7 +158,7 @@ const english = {
   'Untuk pertanyaan atau diskusi lebih lanjut:':'For inquiries or further discussion:','Hubungi melalui Gmail':'Contact me through Gmail','Ruang sertifikat Saya':'My certificate space',
   'Alamat email:':'Email address:','Kaffy · Hak cipta dilindungi':'Kaffy · All rights reserved',
   'GULIR / INDEKS':'SCROLL / INDEX','WEB / 03 · PREVIEW':'WEB / 03 · PREVIEW','Cuplikan tampilan portofolio digital.':'Preview of the digital portfolio.',
-  'REPOSITORY PORTOFOLIO':'PORTFOLIO REPOSITORY','Repository portofolio Kaffy belum dipublikasikan.':'The Kaffy portfolio repository is not published yet.','BELUM TERSEDIA':'NOT AVAILABLE YET',
+  'REPOSITORY PORTOFOLIO':'PORTFOLIO REPOSITORY','Repository portofolio Kaffy tersedia di GitHub.':'The Kaffy portfolio repository is available on GitHub.','Buka repository':'Open repository',
   'Tutup pratinjau':'Close preview','ESC / KEMBALI KE HALAMAN':'ESC / RETURN TO PAGE','Kembali ke website':'Back to portfolio',
   'PROYEK PERSONAL':'PERSONAL PROJECT','Portofolio Digital Kaffy':'Kaffy Digital Portfolio','Website satu halaman untuk memperkenalkan diri, menampilkan kemampuan dan karya, serta mendokumentasikan perjalanan belajar PPLG.':'A one-page website introducing me, showing my skills and projects, and documenting my PPLG learning journey.',
   'Latar belakang & tujuan':'Background & goal','Dibuat sebagai portofolio digital untuk tugas PPLG dan untuk menampilkan profil, keterampilan, karya, serta proses belajar.':'Created as a digital portfolio for a PPLG assignment to present my profile, skills, projects, and learning process.',
